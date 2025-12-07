@@ -1,0 +1,184 @@
+/* Ink-Fade Text Animation */
+@keyframes ink-fade-in {
+  from {
+    opacity: 0;
+    filter: blur(5px);
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    filter: blur(0);
+    transform: translateY(0);
+  }
+}
+
+/* Dust Particle Drift Animation */
+@keyframes dust-particles-drift {
+  0% {
+    transform: translate(0, 0);
+    opacity: 0;
+  }
+  10%,
+  90% {
+    opacity: 1;
+  }
+  100% {
+    transform: translate(var(--tx, 0), var(--ty, 0));
+    opacity: 0;
+  }
+}
+
+/* Caret Blinking for Quill Writing Effect */
+@keyframes caret-blink {
+  50% {
+    border-color: transparent;
+  }
+}
+
+/* Gold Burst - Correct Answer Celebration Animation */
+@keyframes gold-burst-anim {
+  0% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 hsla(var(--accent) / 0);
+  }
+  50% {
+    transform: scale(1.05);
+    box-shadow: 0 0 25px 15px hsla(var(--accent) / 0.5);
+  }
+  100% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 hsla(var(--accent) / 0);
+  }
+}
+
+/* Green Burst - Correct Answer Celebration Animation */
+@keyframes green-burst-anim {
+  0% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 hsla(140, 70%, 40%, 0);
+  }
+  50% {
+    transform: scale(1.05);
+    box-shadow: 0 0 25px 15px hsla(140, 70%, 40%, 0.7);
+  }
+  100% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 hsla(140, 70%, 40%, 0);
+  }
+}
+
+/* Red Ink Splash - Incorrect Answer Penalty Animation */
+@keyframes red-ink-splash-anim {
+  0% {
+    transform: translateX(0);
+  }
+  10% {
+    transform: translateX(-5px) rotate(-2deg);
+  }
+  20% {
+    transform: translateX(5px) rotate(2deg);
+  }
+  30% {
+    transform: translateX(-5px) rotate(-2deg);
+  }
+  40% {
+    transform: translateX(5px) rotate(2deg);
+  }
+  50% {
+    transform: translateX(0);
+    box-shadow: 0 0 20px 5px hsla(var(--destructive) / 0.5);
+  }
+  100% {
+    box-shadow: 0 0 0 0 hsla(var(--destructive) / 0);
+  }
+}
+
+/* Speed Lines Animation */
+@keyframes speed-lines {
+  0% {
+    background-position: 0 0;
+  }
+  100% {
+    background-position: -2000px 0;
+  }
+}
+
+/* Bounce-in animation for modals/cards */
+@keyframes bounce-in {
+  0% {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+  70% {
+    opacity: 1;
+    transform: scale(1.05);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+/* Shake animation for incorrect answer */
+@keyframes shake {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  10%,
+  30%,
+  50%,
+  70%,
+  90% {
+    transform: translateX(-5px);
+  }
+  20%,
+  40%,
+  60%,
+  80% {
+    transform: translateX(5px);
+  }
+}
+
+/* Falling Scroll animation */
+@keyframes fall {
+  from {
+    transform: translateY(-100%) rotate(-15deg);
+  }
+  to {
+    transform: translateY(100vh) rotate(15deg);
+  }
+}
+
+/* Catch animation */
+@keyframes catch-glow {
+  0%,
+  100% {
+    box-shadow: 0 0 15px 5px hsla(var(--accent) / 0);
+  }
+  50% {
+    box-shadow: 0 0 30px 15px hsla(var(--accent) / 0.7);
+  }
+}
+
+/* Timer bar animation */
+@keyframes timer-drain {
+  from {
+    width: 100%;
+  }
+  to {
+    width: 0%;
+  }
+}
+
+/* Page Turn Animation */
+@keyframes page-turn {
+  0% {
+    transform: rotateY(90deg);
+  }
+  50% {
+    transform: rotateY(30deg);
+  }
+  100% {
+    transform: rotateY(0deg);
+  }
+}
